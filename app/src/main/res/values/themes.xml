@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.UpdateApk" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- Garante que o fundo seja transparente para o edge-to-edge funcionar -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item> <!-- False porque seu app é Dark -->
+    </style>
+</resources>
