@@ -47,7 +47,7 @@ Aplicativo Android desenvolvido em **Kotlin** e **Jetpack Compose** para agiliza
    * **Arquivo APK:** Nome do pacote (ex.: `Xplates-debug.apk` — a extensão `.apk` é adicionada automaticamente se omitida).
    * **Pasta de Origem (SMB):** Caminho da pasta compartilhada (ex.: `smb://192.168.0.13/rascunho`).
    * **Usuário e Senha:** Credenciais do Windows (deixe em branco se o compartilhamento for público).
-3. *(Opcional)* Toque na pílula **Modo Normal** no canto superior direito para autorizar o **Shizuku** e habilitar a instalação sem cliques.
+3. *(Opcional)* Toque na pílula **Modo Normal** no canto superior direito para autorizar o **Shizuku** e habilitar a instalação sem cliques. No computador, use: curl -s "http://%CELULAR_IP%:%UPDATEAPK_PORTA%/atualizar" para instalação silenciosa.
 4. Toque em **Atualizar** e aguarde a conclusão.
 
 ---
