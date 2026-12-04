@@ -68,7 +68,7 @@ import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.graphics.ImageBitmap
 import android.graphics.BitmapFactory
 import androidx.compose.ui.graphics.asImageBitmap
-import androidx.compose.ui.platform.LocalContext
+import androidx.compose.runtime.rememberUpdatedState
 
 @Composable
 fun carregarIconeMipmap(idRecurso: Int, tamanhoDp: Int = 30): ImageBitmap {
@@ -493,9 +493,11 @@ fun TelaAtualizador(modifier: Modifier = Modifier) {
             }
         }
     }
+    val iniciarAtualizacaoAtual by rememberUpdatedState { iniciarAtualizacao() }
+
     LaunchedEffect(Unit) {
         RemoteTriggerService.gatilhoAtualizacao.collect {
-            iniciarAtualizacao()
+            iniciarAtualizacaoAtual()   // ← agora usa sempre a versão atual
         }
     }
 
